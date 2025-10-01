@@ -1,0 +1,14 @@
+{
+  "name": "bellco_tests",
+  "version": "1.0.0",
+  "description": "Automated tests using Mocha, Chai, and Selenium WebDriver",
+  "type": "module",
+  "scripts": {
+    "test": "mocha"
+  },
+  "devDependencies": {
+    "chai": "^6.0.1",
+    "mocha": "^11.7.2",
+    "selenium-webdriver": "^4.33.0"
+  }
+}
